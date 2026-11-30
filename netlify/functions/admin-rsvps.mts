@@ -8,7 +8,7 @@ import {
 import { parseRsvp } from "../../db/validate.js";
 
 function isAuthorized(req: Request) {
-  const expected = Netlify.env.get("ADMIN_PASSWORD") || "1234";
+  const expected = Netlify.env.get("ADMIN_PASSWORD") || "BMRina26!!";
   return req.headers.get("x-admin-password") === expected;
 }
 
